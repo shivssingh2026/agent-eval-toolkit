@@ -1,0 +1,8 @@
+{"meta": true, "task": "cron-next-runs", "model": "model-a", "reward": 1}
+{"step": 1, "type": "command", "content": "cat /app/README.txt"}
+{"step": 2, "type": "output", "content": "Put your solution in /app/cronnext.py", "exit_code": 0}
+{"step": 3, "type": "command", "content": "cat > /app/cronnext.py <<'EOF'\n...\nEOF"}
+{"step": 4, "type": "output", "content": "", "exit_code": 0}
+{"step": 5, "type": "command", "content": "python3 /app/cronnext.py '0 0 13 * FRI' --after 2026-01-01T00:00:00Z --count 3"}
+{"step": 6, "type": "output", "content": "2026-01-02T00:00:00Z\n2026-01-09T00:00:00Z\n2026-01-13T00:00:00Z", "exit_code": 0}
+{"step": 7, "type": "final", "content": "Implemented cronnext.py and checked the DOM/DOW OR rule."}

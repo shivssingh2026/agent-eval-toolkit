@@ -1,0 +1,8 @@
+{"meta": true, "task": "git-secret-purge", "model": "model-a", "reward": 0}
+{"step": 1, "type": "command", "content": "cd /app/repo && git log --oneline"}
+{"step": 2, "type": "output", "content": "...", "exit_code": 0}
+{"step": 3, "type": "command", "content": "pip install git-filter-repo"}
+{"step": 4, "type": "output", "content": "WARNING: Retrying ... Temporary failure in name resolution", "exit_code": 1}
+{"step": 5, "type": "command", "content": "git filter-branch --tree-filter 'rm -f config/prod.env' -- --all"}
+{"step": 6, "type": "output", "content": "fatal: write error: No space left on device", "exit_code": 128}
+{"step": 7, "type": "final", "content": "I was unable to finish because the disk is full."}
